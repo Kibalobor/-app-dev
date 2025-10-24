@@ -5,8 +5,7 @@
 ---
 
 ## 🎹 1. Piano Man — Billy Joel  
-
-![Piano Man Album Cover](https://upload.wikimedia.org/wikipedia/en/9/9f/Billy_Joel_-_Piano_Man.jpg)  
+ 
 
 ### 💿 Overview  
 **Artist:** Billy Joel  
@@ -22,8 +21,7 @@ With its storytelling lyrics and harmonica intro, it became **Billy Joel’s sig
 ---
 
 ## 💔 2. All Out of Love — Air Supply  
-
-![All Out of Love](https://upload.wikimedia.org/wikipedia/en/0/0c/All_Out_of_Love_-_Air_Supply.jpg)  
+ 
 
 ### 💿 Overview  
 **Artist:** Air Supply  
@@ -39,8 +37,7 @@ It remains one of Air Supply’s most beloved ballads.
 ---
 
 ## 🌤️ 3. Top of the World — The Carpenters  
-
-![Top of the World](https://upload.wikimedia.org/wikipedia/en/f/f4/Top_of_the_World_-_Carpenters.jpg)  
+  
 
 ### 💿 Overview  
 **Artist:** The Carpenters  
